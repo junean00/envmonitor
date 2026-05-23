@@ -1,0 +1,9 @@
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+sqlalchemy>=2.0.0
+pydantic-settings>=2.0.0
+apscheduler>=3.10.0
+numpy>=1.24.0
+RPi.GPIO>=0.7.1
+adafruit-circuitpython-dht>=3.7.0
+ai-edge-litert>=1.0.0
